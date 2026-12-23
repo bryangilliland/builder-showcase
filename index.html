@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bryan Gilliland · Builder Showcase</title>
+<meta name="description" content="I'm a Fort Worth, Texas builder with years of manufacturing plant-floor experience, and I build software on an iPad. This page is a look at that work, led by Big Daddy's Trades.">
+<meta property="og:title" content="Bryan Gilliland · Builder Showcase">
+<meta property="og:description" content="A look at my software work, led by Big Daddy's Trades.">
+<meta property="og:image" content="img/feed-mix.webp">
+<meta name="theme-color" content="#fbf8f3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23e2611b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='white' text-anchor='middle'%3EBG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/InstrumentSerif-Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark">BG</span> Bryan Gilliland</a>
+    <nav class="navlinks" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#bdt">Big Daddy's Trades</a>
+      <a href="#other">Other work</a>
+      <a href="#how">How I build</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Builder showcase</div>
+      <h1>Bryan<br><em>Gilliland</em></h1>
+      <p class="lede">I'm a Fort Worth, Texas builder with years of manufacturing plant-floor experience, and I build software on an iPad. This page is a look at that work, led by Big Daddy's Trades.</p>
+      <div class="chips">
+        <a class="chip" href="https://github.com/bryangilliland"><span class="dot navy"></span>GitHub <small>github.com/bryangilliland</small></a>
+        <a class="chip" href="https://x.com/BigDaddyoftEes"><span class="dot"></span>Big Daddy's Trades on X <small>x.com/BigDaddyoftEes</small></a>
+        <a class="chip teal" href="https://codeyworks.com"><span class="dot"></span>CodeyWorks <small>codeyworks.com</small></a>
+      </div>
+    </div>
+    <div class="heroart" aria-hidden="true">
+      <div class="phone a"><img src="img/short-tick.webp" alt=""></div>
+      <div class="phone b"><img src="img/feed-mix.webp" alt=""></div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="shead"><span class="snum">01</span><h2>About</h2></div>
+    <div class="about">
+      <div class="prose">
+        <p>I'm Bryan Gilliland, from Fort Worth, Texas. I spent nearly two decades in manufacturing, most of it as a plant manager, and I build software on my own time, with little budget, pairing with AI assistants. I also run CodeyWorks, a Fort Worth consulting business that helps small businesses put practical technology to work.</p>
+        <p>I ship native iOS apps in Swift Playgrounds on an iPad, with no Mac on the desk. I also build Power Apps and Power Automate tools for plant and warehouse operations, and web apps. My strengths are manufacturing, leadership, and working with people.</p>
+      </div>
+      <div class="facts">
+        <div class="row"><div class="ic">📱</div><div><b>iPad-first iOS</b><span>Native apps in Swift Playgrounds</span></div></div>
+        <div class="row"><div class="ic">🏭</div><div><b>Plant &amp; warehouse tools</b><span>Power Apps and Power Automate</span></div></div>
+        <div class="row"><div class="ic">🌐</div><div><b>Web apps</b><span>Small public sites and dashboards</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bdt" class="alt">
+  <div class="wrap">
+    <div class="shead"><span class="snum">02</span><h2>Big Daddy's Trades</h2></div>
+    <div class="bdt-intro">
+      <p>Big Daddy's Trades is my 0DTE options alert system for index products. I designed the alert types from how I actually watch the market, then built a Python engine around them. It started as a native SwiftUI iOS app, shown in the screens below. I later moved it to a live web dashboard that I use for my own trading, with scheduled market scans, a TradingView alert hookup, and an exportable alert log. I also run the trading account <a href="https://x.com/BigDaddyoftEes">@BigDaddyoftEes</a>.</p>
+      <p>The engine covers seven alert types, scores each setup from 0 to 100, and shows that score as a letter grade on a ring gauge. It has dedupe and replay tests; 35 tests are passing. The iOS design has a free tier for SPY and XSP, and locked premium teasers that show only Calls or Puts and the grade, not the ticker, strike, or price levels.</p>
+    </div>
+    <div class="callout"><div>⚠️</div><div><b>Not financial advice.</b> Alerts are educational, not a recommendation to buy or sell. Trading involves risk of loss. The screens on this page use sample data, not a live session. Nothing here is a claim about win rate or performance.</div></div>
+
+    <div class="features">
+      <div class="feat"><div class="n">i.</div><h4>Python alert engine</h4><p>Seven alert types, a BD Score from 0 to 100 with letter grades, plus dedupe and replay tests. 35 tests passing.</p></div>
+      <div class="feat"><div class="n">ii.</div><h4>SwiftUI iOS app</h4><p>iOS 16+, built in Swift Playgrounds on an iPad. Alert feed, retention setting, in-app banners, and a watchlist with search. Later set aside in favor of the web dashboard.</p></div>
+      <div class="feat"><div class="n">iii.</div><h4>Live web dashboard</h4><p>A personal dashboard on Cloudflare Workers that runs the alerts on weekday market scans, takes alerts from TradingView, hides alerts after two hours, and keeps a log that can be exported as a spreadsheet.</p></div>
+      <div class="feat"><div class="n">iv.</div><h4>GitHub Actions Mac build</h4><p>XcodeGen, automatic signing with an App Store Connect API key, and the APNs entitlement, so I can make push-enabled TestFlight builds without a Mac.</p></div>
+      <div class="feat"><div class="n">v.</div><h4>X post-image drafts</h4><p>A generator that prepares image and caption drafts in my voice. Drafts only; nothing auto-posts.</p></div>
+    </div>
+
+    <div class="screens">
+      <div class="cap-head"><h3>The iOS app design</h3><span class="sample">App screens with sample data, not a live session.</span></div>
+      <div class="gallery">
+        <figure class="shot"><div class="frame"><img src="img/feed-mix.webp" alt="Alerts feed with a mix of unlocked cards and a locked premium teaser, plus All, SPY, XSP, and Premium filter chips." loading="lazy"></div><figcaption>The alert feed.</figcaption></figure>
+        <figure class="shot"><div class="frame"><img src="img/ttf-locked.webp" alt="Locked premium Trade the Fade card showing Puts and a letter grade, with ticker, strike, and price levels hidden, and an Unlock with Premium button." loading="lazy"></div><figcaption>Locked premium teaser.</figcaption></figure>
+        <figure class="shot"><div class="frame"><img src="img/ttf-calls.webp" alt="Unlocked Trade the Fade card showing a Calls setup, a letter-grade ring gauge, and sample price levels." loading="lazy"></div><figcaption>Unlocked Trade the Fade card.</figcaption></figure>
+        <figure class="shot"><div class="frame"><img src="img/short-tick.webp" alt="Short Tick Reversal card marked Long, with a letter-grade ring and a sample candlestick chart." loading="lazy"></div><figcaption>Short Tick Reversal.</figcaption></figure>
+        <figure class="shot"><div class="frame"><img src="img/ttf-xsp.webp" alt="Free-tier Trade the Fade card for XSP, showing Puts, a letter-grade ring, and sample price levels." loading="lazy"></div><figcaption>Free-tier XSP card.</figcaption></figure>
+      </div>
+      <div class="contact">
+        <img src="img/contact-sheet.webp" alt="Contact sheet of Big Daddy's Trades app screens, including Trade the Fade unlocked and locked cards, a free XSP card, Short Tick Reversal, and a mixed alert feed." loading="lazy">
+        <div class="txt">
+          <div class="kicker">All screens</div>
+          <h3>Contact sheet</h3>
+          <p>Contact sheet of Big Daddy's Trades app screens, including Trade the Fade unlocked and locked cards, a free XSP card, Short Tick Reversal, and a mixed alert feed.</p>
+          <p class="sample">App screens with sample data, not a live session.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub" id="alerts">
+      <div class="kicker">Big Daddy's Trades</div>
+      <h3>Alert types</h3>
+      <p>Each alert has a BD Score from 0 to 100, shown as a letter grade in the center of a ring gauge. The score is a read on setup quality, not a forecast of the outcome. Exact thresholds and scoring weights stay in the product.</p>
+      <table class="alerts">
+        <thead><tr><th>Alert</th><th>What it is</th></tr></thead>
+        <tbody>
+          <tr><td>BD's Magnet</td><td>Call gamma spike</td></tr>
+          <tr><td>BD's Anchor</td><td>Put gamma spike</td></tr>
+          <tr><td>Long setup</td><td>Long setup</td></tr>
+          <tr><td>Short setup</td><td>Short setup</td></tr>
+          <tr><td>Rug watch</td><td>Heat. A warning, not a buy signal</td></tr>
+          <tr><td>Short Tick Reversal</td><td>Opening move that gets reclaimed</td></tr>
+          <tr><td>Trade the Fade - Hourly</td><td>Reads the first regular-hours hourly candle</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sub">
+      <div class="two">
+        <div id="ios">
+          <div class="kicker">Big Daddy's Trades</div>
+          <h3>The iOS app design</h3>
+          <ul class="checks">
+            <li>Native SwiftUI, iOS 16 or later, written in Swift Playgrounds on an iPad.</li>
+            <li>Alert feed with card and detail screens, a retention setting for how long alerts stay, and in-app banners for new alerts.</li>
+            <li>Free tier covers SPY and XSP.</li>
+            <li>Locked premium cards show only Calls or Puts, the alert name, the time, and the grade. Ticker, strike, and price levels are not on the card at all.</li>
+            <li>Watchlist includes a search bar for adding symbols.</li>
+          </ul>
+        </div>
+        <div id="ci">
+          <div class="kicker">Big Daddy's Trades</div>
+          <h3>Shipping without a Mac</h3>
+          <p>Day-to-day work happens on the iPad. Playgrounds cannot add the Push Notifications entitlement, so the signed build runs on GitHub's free macOS runners.</p>
+          <ul class="checks">
+            <li>XcodeGen turns a project spec into an Xcode project in CI.</li>
+            <li>Automatic signing uses an App Store Connect API key stored as GitHub secrets.</li>
+            <li>The archive includes the APNs entitlement, which is how I can make push-enabled TestFlight builds without owning a Mac.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="other">
+  <div class="wrap">
+    <div class="shead"><span class="snum">03</span><h2>Other work</h2></div>
+    <p style="max-width:720px;margin-bottom:28px">The same iPad-first habit shows up in the rest of the work: native apps, plant-floor tools, and small public sites.</p>
+    <div class="projects">
+      <article class="proj" style="--c:#e2611b">
+        <span class="tag">Web app · AWS</span>
+        <h3>Pic-to-Paid</h3>
+        <p>A web app for skilled trades, built on AWS and open source under the MIT license. A photo of the job becomes a quote, the quote becomes a tracked job, and the job ends in a branded PDF invoice. It also captures receipts with OCR, keeps a job board, and gives customers a QR code to follow their job. From a photo to invoice in no time.</p>
+        <div class="links"><a href="https://pic-to-paid.amplify.app">Pic-to-Paid app</a><a href="https://github.com/bryangilliland/pic-to-paid">pic-to-paid on GitHub</a></div>
+      </article>
+      <article class="proj" style="--c:#1d2b45">
+        <span class="tag">Business site</span>
+        <h3>CodeyWorks site</h3>
+        <p>The website for CodeyWorks, my Fort Worth consulting business for small businesses. It is a five-page static site on Cloudflare, with services, how we work, about, and contact.</p>
+        <div class="links"><a href="https://codeyworks.com">codeyworks.com</a></div>
+      </article>
+      <article class="proj" style="--c:#0f7f74">
+        <span class="tag">iOS app + site</span>
+        <h3>Palletize</h3>
+        <p>An iOS app, plus a public site, for cubing a unit load before it hits the dock. Enter the cases and the pallet and get overall load dimensions, layer pattern and count, ship cube, gross weight, an estimated freight class from density, and a 3D stack view. Units switch between inches and centimeters. Loads can be saved, copied, or shared.</p>
+        <div class="links"><a href="https://bryangilliland.github.io/palletize-site/">Palletize site</a><a href="https://github.com/bryangilliland/palletize-site">palletize-site on GitHub</a></div>
+      </article>
+      <article class="proj" style="--c:#2f6fb5">
+        <span class="tag">Installable web app</span>
+        <h3>0DTE GEX Map</h3>
+        <p>An installable web app that maps gamma exposure for same-day index options from Cboe's delayed options data. It shows gamma walls, the flip level, and the expected move, and it can be added to a phone's home screen like an app.</p>
+        <div class="links"><a href="https://bryangilliland.github.io/gex-map/">0DTE GEX Map</a><a href="https://github.com/bryangilliland/gex-map">gex-map on GitHub</a></div>
+      </article>
+      <article class="proj" style="--c:#b5456f">
+        <span class="tag">iPhone &amp; iPad</span>
+        <h3>Circa '05</h3>
+        <p>A scroll-wheel music player for iPhone and iPad. Spin the wheel through the music in your Apple Music library, with haptic clicks, Album Flip, a now-playing screen, and nine color themes. There is no account, no ads, and no analytics. Settings stay on the device. Searching and streaming the Apple Music catalog need a subscription; songs you own or have downloaded play without one.</p>
+        <div class="links"><a href="https://bryangilliland.github.io/circa05-site/">Circa '05 site</a></div>
+      </article>
+      <article class="proj" style="--c:#3d7d3a">
+        <span class="tag">iOS app + web app</span>
+        <h3>AutoLog</h3>
+        <p>An iOS service log for vehicles and maintenance records. You can scan a receipt on the device with Apple's Vision framework; the app suggests a date, services, total, and mileage from the text, and nothing is saved until you confirm it. There is no login, no server, and no network calls. Records stay on the device. A browser version works the same way, with records stored in the browser and no account.</p>
+        <div class="links"><a href="https://bryangilliland.github.io/autolog-web/">AutoLog web app</a><a href="https://github.com/bryangilliland/autolog-web">autolog-web on GitHub</a></div>
+      </article>
+      <article class="proj" style="--c:#8a5a1f">
+        <span class="tag">Power Apps</span>
+        <h3>Plant apps</h3>
+        <p>Internal tools for plant operations, built in Power Apps. <span class="note">No public demo.</span></p>
+        <ul>
+          <li><b>Load Pics:</b> a Power Apps and Power Automate workflow that captures shipping photos and saves them to SharePoint in a folder named for the load.</li>
+          <li><b>QR / serial scan:</b> a Power Apps tool for the dock. Enter a bill of lading, scan unit codes or type them in, and record each serial against that load.</li>
+          <li><b>WMS:</b> a Power Apps warehouse app for receiving, put-away, bin moves, picking, shipping confirmation, cycle counts, and movement history, on SharePoint lists.</li>
+        </ul>
+      </article>
+      <article class="proj" style="--c:#5b4bb0">
+        <span class="tag">Web prototype</span>
+        <h3>Manufacturing scheduler demo</h3>
+        <p>A public web prototype for production planning. It has a week board by work center, a queue of unscheduled orders, and drag-and-drop to place work. The numbers on the demo board are sample data.</p>
+        <div class="links"><a href="https://bryangilliland.github.io/manufacturing-scheduler-demo/">Live demo</a><a href="https://github.com/bryangilliland/manufacturing-scheduler-demo">Repo on GitHub</a></div>
+      </article>
+      <article class="proj" style="--c:#c2410c">
+        <span class="tag">Hardware · firmware</span>
+        <h3>Grok Sphere</h3>
+        <p>Personal-use firmware for a Waveshare ESP32-S3 round-screen sphere, plus a Windows companion. It talks over USB or local Wi-Fi. The face blinks when idle and changes for listening, thinking, talking, and errors. A clock and Fort Worth weather screen is one tap away.</p>
+        <div class="links"><a href="https://github.com/bryangilliland/grok-sphere">grok-sphere on GitHub</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="alt">
+  <div class="wrap">
+    <div class="shead"><span class="snum">04</span><h2>How I build</h2></div>
+    <div class="how">
+      <div class="step"><p>iPad-first. Day-to-day iOS work happens in Swift Playgrounds. When a step needs a Mac, I use GitHub Actions.</p></div>
+      <div class="step"><p>I pair with AI assistants to move faster, then I test the work and decide what ships.</p></div>
+      <div class="step"><p>I ship useful tools on near-zero budget: Playgrounds, GitHub's free plan, GitHub Pages, and Power Apps on an existing Microsoft 365 license.</p></div>
+      <div class="step"><p>I came to software from the plant floor, not from a desk job. That shapes what I build and who I build it for.</p></div>
+    </div>
+
+    <div class="contact-cta">
+      <div>
+        <h2>Get in touch</h2>
+        <p>You can reach me on X at @BigDaddyoftEes, or through CodeyWorks at codeyworks.com.</p>
+      </div>
+      <div class="chips">
+        <a class="chip" href="https://x.com/BigDaddyoftEes"><span class="dot"></span>@BigDaddyoftEes</a>
+        <a class="chip" href="https://github.com/bryangilliland"><span class="dot"></span>GitHub</a>
+        <a class="chip" href="https://codeyworks.com"><span class="dot"></span>CodeyWorks</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Bryan Gilliland · Fort Worth, Texas</div></footer>
+</body>
+</html>
